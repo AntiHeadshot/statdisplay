@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <style>
+        :root {
+            font-size: 1.2rem;
+        }
+
+        details {
+            padding-inline: 24px;
+        }
+    </style>
+</head>
+
+<body>
+    <template id="SystemTemplate">
+        <details id="system">
+            <summary></summary>
+        </details>
+    </template>
+
+    <template id="Template">
+        <details id="tier">
+            <summary></summary>
+            <div>
+                <span id="desc"></span>
+                <span id="cost"></span>
+                <details id="Infos">
+                </details>
+            </div>
+        </details>
+    </template>
+
+    <template id="TemplateInfo">
+        <div>
+            <span id="label"> </span>
+            <span id="from"> </span>
+            <span id="to"> </span>
+            <span id="unit"> </span>
+        </div>
+    </template>
+
+    <div id="parent">
+    </div>
+    <script src="sctipt.js"></script>
+</body>
+
+</html>
